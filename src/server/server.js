@@ -22,6 +22,7 @@ const { logger } = require("./services/winston");
 
 const { COSMOSDB_URL } = require("./config");
 const { crawlerPolicy } = require("./middleware/crawlerPolicy");
+const { basicAuth } = require("./middleware/basicAuth");
 
 function byteToHex(byte) {
   return ("0" + byte.toString(16)).slice(-2);
@@ -134,6 +135,7 @@ app.set("trust proxy", 1);
 app.enable("trust proxy");
 app.use(clsMiddleware);
 app.use(crawlerPolicy(process.env.ALLOW_SEARCH_INDEXING === "true"));
+app.use(basicAuth());
 app.use(forceDomainOrSchema);
 app.use(limiter);
 app.use(session(sessionOptions));
