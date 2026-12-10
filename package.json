@@ -1,6 +1,6 @@
 {
   "name": "register_a_food_business_front_end",
-  "version": "18.1.0",
+  "version": "18.2.0",
   "engines": {
     "node": ">=22.14.0"
   },
@@ -10,10 +10,10 @@
     "start": "NODE_ENV=production node ./src/server/server.js",
     "debug": "npm run sass-dev && node --inspect src/server/server.js",
     "debug:prod": "npm run sass-dev && NODE_ENV=production node --inspect src/server/server.js",
-    "local:dev": "npm run sass-dev && nodemon ./src/server/server.js",
-    "local:start": "npm run sass-dev && (export $(grep -v '^#' .env | xargs -d '\n')) && cross-env NODE_ENV=production nodemon ./src/server.js",
-    "local:debug": "npm run sass-dev && nodemon --inspect src/server/server.js",
-    "local:debug:prod": "npm run sass-dev && NODE_ENV=production nodemon --inspect src/server/server.js",
+    "local:dev": "npm run sass-dev && npx --yes nodemon@3.1.14 ./src/server/server.js",
+    "local:start": "npm run sass-dev && (export $(grep -v '^#' .env | xargs -d '\n')) && cross-env NODE_ENV=production npx --yes nodemon@3.1.14 ./src/server.js",
+    "local:debug": "npm run sass-dev && npx --yes nodemon@3.1.14 --inspect src/server/server.js",
+    "local:debug:prod": "npm run sass-dev && NODE_ENV=production npx --yes nodemon@3.1.14 --inspect src/server/server.js",
     "version": "NODE_ENV=production node -v",
     "testindex": "jest index",
     "test": "jest ./src ./pages --coverage",
@@ -38,7 +38,6 @@
     "@slice-and-dice/register-a-food-business-validation": "^1.30.2",
     "accessible-autocomplete": "3.0.1",
     "applicationinsights": "2.9.8",
-    "applicationinsights-native-metrics": "^0.0.11",
     "axios": "^1.15.0",
     "browserify": "^17.0.1",
     "cheerio": "1.0.0-rc.12",
@@ -64,7 +63,6 @@
     "mongodb": "^7.1.1",
     "morgan": "^1.10.1",
     "node-cache": "^5.1.2",
-    "nodemon": "^3.1.14",
     "nunjucks": "^3.2.4",
     "nunjucks-date-filter": "^0.1.1",
     "prop-types": "^15.8.1",
@@ -75,7 +73,6 @@
     "winston-azure-application-insights": "^4.0.0"
   },
   "devDependencies": {
-    "@babel/cli": "^7.28.6",
     "@babel/core": "^7.29.0",
     "@babel/plugin-transform-runtime": "^7.29.0",
     "babel-eslint": "^10.1.0",
@@ -93,16 +90,14 @@
     "prettier": "^3.8.1",
     "regenerator-runtime": "^0.14.1",
     "sass": "^1.98.0",
-    "snyk": "^1.1303.2",
-    "source-map-resolve": "^0.6.0"
+    "snyk": "^1.1303.2"
   },
   "overrides": {
-    "applicationinsights-native-metrics": {
-      "tar": "7.5.13"
-    },
     "csurf": {
       "cookie": "1.1.1"
-    }
+    },
+    "highcharts": "^12.6.2",
+    "markdown-it": "^15.0.2"
   },
   "prettier": {
     "trailingComma": "none",
