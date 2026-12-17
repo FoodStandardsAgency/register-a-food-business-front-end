@@ -51,7 +51,7 @@ function render(language) {
     props: {
       language,
       acceptAllCookies: "true", // suppress the cookie banner: this page sets no cookies
-      currentPageTitle: "Sorry, there is a problem with the service"
+      currentPageTitle: "Something went wrong and your form could not be submitted"
     }
   });
   const css = fs

@@ -726,8 +726,8 @@
 	"You can change which cookies you're happy for us to use.": "You can change which cookies you're happy for us to use.",
 	"Find out more about": "Find out more about",
 	"how to manage cookies (opens in a new tab)": "how to manage cookies (opens in a new tab)",
-	"Sorry, there is a problem with the service": "Sorry, there is a problem with the service",
-	"The security system that protects this service has blocked your submission. This can sometimes happen, even if there is no obvious problem with the text.": "The security system that protects this service has blocked your submission. This can sometimes happen, even if there is no obvious problem with the text.",
-	"However, you can try rewording your answers – for example, by using simpler punctuation. Click back to return to the form, reword your answers, and then resubmit the form.": "However, you can try rewording your answers – for example, by using simpler punctuation. Click back to return to the form, reword your answers, and then resubmit the form.",
-	"Your answers from earlier pages have been saved. You may need to re-enter your most recent answers.": "Your answers from earlier pages have been saved. You may need to re-enter your most recent answers."
+	"Something went wrong and your form could not be submitted": "Something went wrong and your form could not be submitted",
+	"Please go back and try again. You may be able to submit your form by simplifying your answers or punctuation.": "Please go back and try again. You may be able to submit your form by simplifying your answers or punctuation.",
+	"Your earlier answers have been saved, but you may need to enter your latest answers again.": "Your earlier answers have been saved, but you may need to enter your latest answers again.",
+	"If you still cannot submit your registration, please contact our support team at": "If you still cannot submit your registration, please contact our support team at"
 }
