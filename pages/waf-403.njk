@@ -36,7 +36,7 @@
       document.head.appendChild(css);
       if (cy) {
         document.documentElement.lang = "cy";
-        document.title = {{ __("Sorry, there is a problem with the service", "cy") | dump | safe }};
+        document.title = {{ __("Something went wrong and your form could not be submitted", "cy") | dump | safe }};
         var links = { languageEnHeader: "underline;normal;pointer", languageCyHeader: "none;bold;default" };
         for (var id in links) {
           var a = document.getElementById(id);
@@ -64,11 +64,10 @@
   {% for lang in ["en", "cy"] %}
   <div class="govuk-grid-row" id="waf-403-{{ lang }}" lang="{{ lang }}">
     <div class="govuk-grid-column-two-thirds">
-      <h1 class="govuk-heading-l">{{ __("Sorry, there is a problem with the service", lang) }}</h1>
-      <p class="govuk-body">{{ __("The security system that protects this service has blocked your submission. This can sometimes happen, even if there is no obvious problem with the text.", lang) }}</p>
-      <p class="govuk-body">{{ __("However, you can try rewording your answers – for example, by using simpler punctuation. Click back to return to the form, reword your answers, and then resubmit the form.", lang) }}</p>
-      <p class="govuk-body">{{ __("Your answers from earlier pages have been saved. You may need to re-enter your most recent answers.", lang) }}</p>
-      <p class="govuk-body">{{ __("Please contact your Local Council if you need to speak to someone about your food business registration urgently.", lang) }}</p>
+      <h1 class="govuk-heading-l">{{ __("Something went wrong and your form could not be submitted", lang) }}</h1>
+      <p class="govuk-body">{{ __("Please go back and try again. You may be able to submit your form by simplifying your answers or punctuation.", lang) }}</p>
+      <p class="govuk-body">{{ __("Your earlier answers have been saved, but you may need to enter your latest answers again.", lang) }}</p>
+      <p class="govuk-body">{{ __("If you still cannot submit your registration, please contact our support team at", lang) }} <a class="govuk-link" href="mailto:RCD.DigitalServices@food.gov.uk">RCD.DigitalServices@food.gov.uk</a>.</p>
     </div>
   </div>
   {% if loop.first %}<hr id="waf-403-break" class="govuk-section-break govuk-section-break--l govuk-section-break--visible">{% endif %}
