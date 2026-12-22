@@ -48,7 +48,18 @@ module.exports = {
       }
     }
   },
+  // parse5 8 (used by cheerio in the page tests) ships only as ES modules, so Jest has to convert it.
   transform: {
-    "^.+\\.njk$": "jest-nunjucks"
-  }
+    "^.+\\.njk$": "jest-nunjucks",
+    "/node_modules/(parse5|entities)/.+\\.js$": [
+      "babel-jest",
+      {
+        plugins: [
+          "@babel/plugin-transform-export-namespace-from",
+          "@babel/plugin-transform-modules-commonjs"
+        ]
+      }
+    ]
+  },
+  transformIgnorePatterns: ["/node_modules/(?!(parse5|entities)/)"]
 };
